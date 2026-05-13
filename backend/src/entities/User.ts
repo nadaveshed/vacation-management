@@ -11,12 +11,11 @@ export class User {
     @PrimaryGeneratedColumn()
     id!: number;
 
-    @Column()
+    @Column({ unique: true })
     name!: string;
 
     @Column({
-        type: "enum",
-        enum: UserRole,
+        type: "varchar",
         default: UserRole.REQUESTER
     })
     role!: UserRole;

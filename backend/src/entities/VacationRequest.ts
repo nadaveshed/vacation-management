@@ -29,8 +29,7 @@ export class VacationRequest {
     reason?: string;
 
     @Column({
-        type: "enum",
-        enum: RequestStatus,
+        type: "varchar",
         default: RequestStatus.PENDING
     })
     status!: RequestStatus;
